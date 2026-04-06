@@ -1,0 +1,11 @@
+donor_url;backlink_url;anchor_text;target_url;anchor_type;status;notes
+www.blog-seo.fr;www.blog-seo.fr/article-netlinking;agence SEO Paris;www.newp.fr/seo;brand;active;Article sponsorisé
+annuaire-pro.com;annuaire-pro.com/newp;NEWP;www.newp.fr;brand;active;Inscription annuaire
+www.journaldunet.com;www.journaldunet.com/solutions/seo/guide-backlinks;stratégie netlinking agence;www.newp.fr/netlinking;exact;active;Guest post
+forum-webmaster.fr;forum-webmaster.fr/discussions/outils-seo;outils SEO et netlinking;www.newp.fr/outils;partial;active;Réponse forum
+www.site-partenaire.com;www.site-partenaire.com/ressources;https://www.newp.fr;www.newp.fr;naked;active;Lien ressource
+blog-marketing.fr;blog-marketing.fr/top-agences-seo-2025;NEWP agence digitale;www.newp.fr;brand;active;Top agences
+www.exemple-perdu.com;www.exemple-perdu.com/ancien-article;référencement naturel;www.newp.fr/seo;exact;lost;Lien retiré par le site
+annuaire-seo.net;annuaire-seo.net/agences/newp;cliquez ici;www.newp.fr/contact;naked;active;
+presse-digitale.fr;presse-digitale.fr/interview-newp;Sébastien Papot NEWP;www.newp.fr/equipe;brand;pending;En attente publication
+www.partenaire-tech.io;www.partenaire-tech.io/blog/seo-tips;optimisation SEO technique;www.newp.fr/audit-seo;partial;active;Collaboration blog
